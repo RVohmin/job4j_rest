@@ -1,6 +1,6 @@
 package ru.job4j.auth.domain;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.sql.Timestamp;
 import java.util.ArrayList;
 import java.util.List;
